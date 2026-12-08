@@ -1,5 +1,6 @@
 # Python
 venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
@@ -13,12 +14,15 @@ npm-debug.log*
 
 # Env
 .env
-.env.local
+.env.*
+!.env.example
 
-# macOS
+# Medical data (never commit patient files)
+*.dcm
+*.dicom
+
+# macOS / IDE
 .DS_Store
-
-# IDE
 .idea/
 .vscode/
 *.swp
